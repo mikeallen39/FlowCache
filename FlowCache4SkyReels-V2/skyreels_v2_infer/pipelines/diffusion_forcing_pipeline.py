@@ -1,3 +1,6 @@
+# Modified by the FlowCache authors in 2026.
+# Upstream reference: SkyReels-V2/skyreels_v2_infer/pipelines/diffusion_forcing_pipeline.py
+#
 import math
 import os
 from typing import List

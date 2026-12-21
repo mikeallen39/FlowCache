@@ -1,3 +1,8 @@
+# Modified by the FlowCache authors in 2026.
+# Upstream reference: MAGI-1/inference/model/dit/dit_module.py
+# Copyright (c) 2025 SandAI. All Rights Reserved.
+# MAGI-1 portions are licensed under Apache-2.0 (THIRD_PARTY_NOTICES.md#apache-license-20).
+#
 import torch
 from .kv_compressor import KVCompressor
 from inference.model.dit.dit_module import CustomLayerNormLinear, FusedLayerNorm, PerChannelQuantizedFp8Linear, Attention

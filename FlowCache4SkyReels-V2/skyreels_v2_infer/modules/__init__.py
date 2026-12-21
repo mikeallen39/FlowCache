@@ -1,3 +1,6 @@
+# Modified by the FlowCache authors in 2026.
+# Upstream reference: SkyReels-V2/skyreels_v2_infer/modules/__init__.py
+#
 import gc
 import os
 

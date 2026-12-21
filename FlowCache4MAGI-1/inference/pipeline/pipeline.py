@@ -1,3 +1,6 @@
+# Modified by the FlowCache authors in 2026.
+# Upstream reference: MAGI-1/inference/pipeline/pipeline.py
+#
 # Copyright (c) 2025 SandAI. All Rights Reserved.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

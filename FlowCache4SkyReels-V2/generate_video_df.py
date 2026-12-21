@@ -1,3 +1,6 @@
+# Modified by the FlowCache authors in 2026.
+# Upstream reference: SkyReels-V2/generate_video_df.py
+#
 import argparse
 import gc
 import os

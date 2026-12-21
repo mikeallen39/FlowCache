@@ -1,3 +1,6 @@
+# Modified by the FlowCache authors in 2026. Translated a comment.
+# Upstream reference: SkyReels-V2/skycaptioner_v1/scripts/vllm_struct_caption.py
+#
 
 import torch
 import decord

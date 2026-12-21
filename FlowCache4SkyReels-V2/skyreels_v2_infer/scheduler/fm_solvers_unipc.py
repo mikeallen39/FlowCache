@@ -1,3 +1,8 @@
+# Modified by the FlowCache authors in 2026. Added a denoising comment.
+# Upstream reference: SkyReels-V2/skyreels_v2_infer/scheduler/fm_solvers_unipc.py
+# Diffusers portions: Copyright 2024 TSAIL Team and The HuggingFace Team. All rights reserved.
+# Diffusers portions are licensed under Apache-2.0 (THIRD_PARTY_NOTICES.md#apache-license-20).
+#
 # Copied from https://github.com/huggingface/diffusers/blob/v0.31.0/src/diffusers/schedulers/scheduling_unipc_multistep.py
 # Convert unipc for flow matching
 # Copyright 2024-2025 The Alibaba Wan Team Authors. All rights reserved.

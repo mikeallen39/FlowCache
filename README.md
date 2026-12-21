@@ -14,7 +14,7 @@
 
 Achieving **2.38× speedup on MAGI-1** and **6.7× on SkyReels-V2** with negligible quality degradation
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Licensing by component](https://img.shields.io/badge/Licensing-by%20component-blue.svg)](#license)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-ee4c2c.svg)](https://pytorch.org/)
 
@@ -32,6 +32,7 @@ Achieving **2.38× speedup on MAGI-1** and **6.7× on SkyReels-V2** with negligi
 - [Todo](#todo)
 - [Contact](#contact)
 - [Citation](#citation)
+- [License](#license)
 - [Acknowledgments](#acknowledgments)
 
 ---
@@ -205,6 +206,25 @@ If you find FlowCache useful for your research, please cite:
       url={https://arxiv.org/abs/2602.10825}, 
 }
 ```
+
+---
+
+## License
+
+The [MIT License](LICENSE) applies to original FlowCache source code within the scope stated there. In the [MAGI-1 cache directory](FlowCache4MAGI-1/inference/pipeline/cache/),
+`__init__.py`, `base.py`, `cachereuse.py`, and `kv_compressor.py` are explicitly
+licensed under MIT. Include the MIT copyright and permission notice when
+redistributing copies or substantial portions of these files.
+
+The adjacent `utils.py` retains Apache 2.0. The separate
+`inference/pipeline/kvcompress/` directory and the SkyReels-V2 integration
+are outside this four-file designation.
+
+Third-party code retains its upstream terms. See the
+[third-party notices](THIRD_PARTY_NOTICES.md), particularly the
+[SkyReels-V2 source licensing note](THIRD_PARTY_NOTICES.md#skyreels-v2-and-wan),
+before redistributing code. Model weights and other non-code assets are
+outside the MIT grant.
 
 ---
 

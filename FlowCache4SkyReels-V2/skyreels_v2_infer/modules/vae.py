@@ -1,3 +1,6 @@
+# Modified by the FlowCache authors in 2026. Translated a comment.
+# Upstream reference: SkyReels-V2/skyreels_v2_infer/modules/vae.py
+#
 # Copyright 2024-2025 The Alibaba Wan Team Authors. All rights reserved.
 import logging
 
